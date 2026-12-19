@@ -1,4 +1,4 @@
-# Hi, I'm Juan Manuel Ambriz 👋
+# Hi, I'm Juan Manuel Ambriz
 
 Computer Engineer (ITAM) based in Mexico City. I build AI-powered systems and automate infrastructure — and I care about what happens after the demo: reliability, testing, and production.
 
